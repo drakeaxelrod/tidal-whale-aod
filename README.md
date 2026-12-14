@@ -2,7 +2,7 @@
 
 A personal rebuild of the **Tidal Whale** watch face with an extended always-on display, for the Amazfit Balance 2 (Zepp OS, 480×480).
 
-Version 1.2.0-aod.
+Version 1.3.0-aod.
 
 ## Credit
 
@@ -27,6 +27,12 @@ Steps:
 3. Scan the code above. If you are reading this on the phone itself, take a screenshot and use the gallery button on the scan screen.
 
 The phone and the watch must be signed in to the same Zepp account.
+
+## Using the face
+
+- **Edit the four slots.** Long-press the face on the watch and choose Edit. The top, left, right and bottom slots around the time can each show battery (the moon), heart rate, steps, date or weather.
+- **The whale shows step progress.** It swims clockwise around the ring: the top is 0 %, the bottom is half of your step goal, and it is back at the top when the goal is reached.
+- **Always-on display.** Turn on Always-on Display in the watch settings. The face then shows outline digits, the wave and a whale outline when the screen dims.
 
 ## Files
 
