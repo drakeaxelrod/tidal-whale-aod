@@ -2,7 +2,7 @@
 
 A personal rebuild of the **Tidal Whale** watch face with an extended always-on display, for the Amazfit Balance 2 (Zepp OS, 480×480).
 
-Version 1.4.0-aod.
+Version 1.4.1-aod.
 
 ## Credit
 
