@@ -2,7 +2,7 @@
 
 A personal rebuild of the **Tidal Whale** watch face with an extended always-on display, for the Amazfit Balance 2 (Zepp OS, 480×480).
 
-Version 1.5.0-aod.
+Version 1.6.0-aod.
 
 ## Credit
 
@@ -32,10 +32,11 @@ The phone and the watch must be signed in to the same Zepp account.
 
 - **Edit.** Long-press the face on the watch and choose Edit.
   - The large box around the time changes the colour theme: Tidal (the original colours), Lagoon, Aurora, Dusk, Sunset or Mono.
+  - The box on the lower left of the ring changes the swimmer: whale, shark, octopus or jellyfish.
   - The four small boxes (top, left, right, bottom) each show battery (the moon), heart rate, steps, date or weather.
-- **The whale shows step progress.** It swims clockwise around the ring, at the end of the bright step trail: the top is 0 %, the bottom is half of your step goal, and it is back at the top when the goal is reached.
-- **Animation.** While the screen is on, the wave between the hour and the minutes moves and the whale swims.
-- **Always-on display.** Turn on Always-on Display in the watch settings. The face then shows outline digits, the wave and a whale outline when the screen dims.
+- **The swimmer shows step progress.** It swims clockwise around the ring, at the end of the bright step trail: the top is 0 %, the bottom is half of your step goal, and it is back at the top when the goal is reached.
+- **Animation.** While the screen is on, the wave between the hour and the minutes moves and the swimmer's body flexes.
+- **Always-on display.** Turn on Always-on Display in the watch settings. The face then shows outline digits, the wave and an outline of the swimmer when the screen dims.
 
 ## Files
 
